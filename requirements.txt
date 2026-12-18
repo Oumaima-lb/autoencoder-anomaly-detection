@@ -1,0 +1,10 @@
+# À compléter avec les versions EXACTES utilisées (pip freeze) par P2
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+scipy
+joblib
+tensorflow   # ou torch, selon le choix de l'équipe
+jupyter
