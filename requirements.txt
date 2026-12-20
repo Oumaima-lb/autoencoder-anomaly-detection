@@ -6,5 +6,5 @@ matplotlib
 seaborn
 scipy
 joblib
-tensorflow   # ou torch, selon le choix de l'équipe
+tensorflow   # ou torch
 jupyter
