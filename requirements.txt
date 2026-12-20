@@ -1,4 +1,5 @@
 # À compléter avec les versions EXACTES utilisées (pip freeze) par P2
+python 
 numpy
 pandas
 scikit-learn
