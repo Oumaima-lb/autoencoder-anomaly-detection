@@ -1,11 +1,11 @@
-# À compléter avec les versions EXACTES utilisées (pip freeze) par P2
-python 
-numpy
-pandas
-scikit-learn
-matplotlib
-seaborn
-scipy
-joblib
-tensorflow   # ou torch
-jupyter
+python==3.14.6
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+matplotlib==3.11.1
+seaborn==0.13.2
+joblib==1.5.3
+tensorflow==2.22.0rc0
+jupyter==1.1.1
+jupyterlab==4.6.2
